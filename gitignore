@@ -1,0 +1,21 @@
+# Your personal data (contains your TMDB key, watched list, diary)
+config.json
+poster_cache/
+custom_posters/
+errors.log
+wrapped.mp3
+
+# PyInstaller output (publish the .exe in GitHub Releases instead)
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
